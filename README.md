@@ -1,22 +1,20 @@
-# Python Programming Faculty Portal – Ms Sayali Dolas
+# Python Programming Course Website
 
-This static website contains the official five-module theory syllabus from the uploaded CSE1005 syllabus and the eight practical experiment titles from the uploaded CSE1005P lab manual.
+Faculty: Ms Sayali Dolas | D.Y. Patil International University, Akurdi | AY 2026–27
 
-## Publish using GitHub Pages
-1. Extract this ZIP file.
-2. Create a GitHub repository (for example, `python-programming`).
-3. Upload all extracted files and folders to the repository root. Keep `index.html` at the root.
-4. Open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select branch `main` and folder `/(root)`, then Save.
-7. Wait for deployment. GitHub will display the public website URL in the Pages section.
+## Publish on GitHub Pages
+1. Extract this ZIP.
+2. Upload **all files and folders inside** the extracted folder to the repository root (not the outer folder).
+3. Confirm `index.html`, `assets/`, `modules/`, `practicals/`, and `downloads/` are visible at the repository root.
+4. Repository Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save.
+5. Wait for the Pages deployment to finish, then open the site URL.
 
-## Included
-- Home page with faculty/course details
-- Five theory module pages
-- Eight practical experiment titles
-- Downloads: uploaded theory syllabus and practical lab manual
-- Starter pages for programs, question bank, viva and references
+## Site contents
+- `index.html`: home page
+- `theory.html`, `modules/`: five modules with topic-wise notes and examples
+- `practicals.html`, `practicals/`: eight experiments and experiment-wise PDF references
+- `programs.html`: example programs and outputs
+- `viva.html`: theory Q&A and practical viva prompts
+- `downloads/`: original supplied syllabi/manual and experiment PDFs
 
-## Content accuracy
-Theory module topics and the references/textbooks are based on the supplied CSE1005 theory syllabus. Practical titles are based on the supplied CSE1005P lab manual. The programs, notes and question banks are intentionally starter sections; add/verify teaching content before publishing.
+All internal links are relative and designed to work under a GitHub Pages project URL.

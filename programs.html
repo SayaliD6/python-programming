@@ -1,1 +1,44 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Programs and Code Practice | Python Programming</title><link rel="stylesheet" href="style.css"></head><body><main class="content-page container"><a class="back" href="index.html">← Back to course home</a><p class="eyebrow">CSE1005</p><h1>Programs and Code Practice</h1><p>Use this page to add faculty-verified Python programs with sample inputs and outputs, grouped by theory module and practical experiment.</p></main></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Programs and Outputs | Python Programming</title><link rel="stylesheet" href="assets/style.css"></head><body><header class="top"><small>D.Y. PATIL INTERNATIONAL UNIVERSITY, AKURDI · AY 2026–27</small><h1>Programs and Outputs</h1><div>Practice-ready Python examples mapped to the course topics</div></header><main class="wrap"><nav class="nav"><a href="index.html">Home</a><a href="theory.html">Theory</a><a href="practicals.html">Practicals</a><a href="programs.html">Programs</a><a href="viva.html">Viva & Questions</a><a href="downloads.html">Downloads</a></nav><article class="lesson"><h2>1. Looping: sum of first n natural numbers</h2><pre class="code">n = 5
+total = 0
+for value in range(1, n + 1):
+    total += value
+print(&quot;Sum:&quot;, total)</pre><h3>Expected output</h3><div class="output">Sum: 15</div></article><article class="lesson"><h2>2. Conditional: largest of three numbers</h2><pre class="code">a, b, c = 12, 7, 19
+if a &gt;= b and a &gt;= c:
+    largest = a
+elif b &gt;= a and b &gt;= c:
+    largest = b
+else:
+    largest = c
+print(&quot;Largest:&quot;, largest)</pre><h3>Expected output</h3><div class="output">Largest: 19</div></article><article class="lesson"><h2>3. Function and lambda</h2><pre class="code">def cube(n):
+    return n ** 3
+
+values = [1, 2, 3]
+print(list(map(lambda x: cube(x), values)))</pre><h3>Expected output</h3><div class="output">[1, 8, 27]</div></article><article class="lesson"><h2>4. List, tuple, set and dictionary</h2><pre class="code">numbers = [2, 3, 2]
+point = (4, 5)
+unique = set(numbers)
+student = {&quot;name&quot;: &quot;Asha&quot;, &quot;marks&quot;: 90}
+print(numbers, point, unique, student)</pre><h3>Expected output</h3><div class="output">[2, 3, 2] (4, 5) {2, 3} {&#x27;name&#x27;: &#x27;Asha&#x27;, &#x27;marks&#x27;: 90}</div></article><article class="lesson"><h2>5. Regex validation</h2><pre class="code">import re
+email = &quot;student@example.com&quot;
+pattern = r&quot;^[\w.-]+@[\w.-]+\.\w{2,}$&quot;
+print(bool(re.fullmatch(pattern, email)))</pre><h3>Expected output</h3><div class="output">True</div></article><article class="lesson"><h2>6. Class and object</h2><pre class="code">class Rectangle:
+    def __init__(self, length, width):
+        self.length = length
+        self.width = width
+    def area(self):
+        return self.length * self.width
+
+print(Rectangle(5, 4).area())</pre><h3>Expected output</h3><div class="output">20</div></article><article class="lesson"><h2>7. File handling and exceptions</h2><pre class="code">try:
+    with open(&quot;sample.txt&quot;, &quot;w&quot;, encoding=&quot;utf-8&quot;) as f:
+        f.write(&quot;Hello file&quot;)
+    with open(&quot;sample.txt&quot;, encoding=&quot;utf-8&quot;) as f:
+        print(f.read())
+except OSError as error:
+    print(&quot;File error:&quot;, error)</pre><h3>Expected output</h3><div class="output">Hello file</div></article><article class="lesson"><h2>8. NumPy, Pandas and Matplotlib</h2><pre class="code">import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+scores = np.array([70, 80, 90])
+df = pd.DataFrame({&quot;score&quot;: scores})
+print(df[&quot;score&quot;].mean())
+plt.bar([&quot;A&quot;, &quot;B&quot;, &quot;C&quot;], scores)
+plt.title(&quot;Scores&quot;)
+plt.show()</pre><h3>Expected output</h3><div class="output">80.0 (then a bar chart)</div></article><section class="panel"><h2>Complete experiment programs</h2><p>For all prescribed practical programs and their exact sample outputs, open the corresponding experiment PDF or complete lab manual.</p><a class="btn" href="practicals.html">Go to practicals</a></section><div class="footer">Prepared for CSE1005 Python Programming · Ms Sayali Dolas · D.Y. Patil International University, Akurdi<br><small>Learning notes are supplementary explanations aligned to the supplied syllabus. Follow the university syllabus and lab manual for prescribed requirements.</small></div></main></body></html>
