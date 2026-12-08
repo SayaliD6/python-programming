@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Module 3: Data Structures in Python | Python Programming</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><small>D.Y. PATIL INTERNATIONAL UNIVERSITY, AKURDI · AY 2026–27</small><h1>Module 3: Data Structures in Python</h1><div>Theory module · Contact hours: 7 · CSE1005</div></header><main class="wrap"><nav class="nav"><a href="../index.html">Home</a><a href="../theory.html">Theory</a><a href="../practicals.html">Practicals</a><a href="../programs.html">Programs</a><a href="../viva.html">Viva & Questions</a><a href="../downloads.html">Downloads</a></nav><section class="hero"><span class="tag">MODULE 3</span><h2>What you will learn</h2><p>This module follows the topics listed in the supplied CSE1005 theory syllabus. Work through each lesson, run the examples in Python 3, and attempt the practice tasks.</p><ol><li><a href="#lesson1">Strings and string operations</a></li><li><a href="#lesson2">Lists and list methods</a></li><li><a href="#lesson3">Tuples</a></li><li><a href="#lesson4">Sets</a></li><li><a href="#lesson5">Dictionaries and operations</a></li><li><a href="#lesson6">List comprehension</a></li><li><a href="#lesson7">Regular expressions (Regex)</a></li></ol></section><article class="lesson" id="lesson1"><h2>1. Strings and string operations</h2><p>A string is an immutable sequence of Unicode characters. Indexing accesses one character; slicing selects a range using [start:stop:step]. Useful methods include lower(), upper(), strip(), replace(), split(), join(), find() and count(). Immutability means methods return new strings rather than changing the original.</p><h3>Example program</h3><pre class="code">text = &quot;  Python Programming  &quot;
+clean = text.strip()
+print(clean.upper())
+print(clean[0:6])</pre><h3>Expected result / explanation</h3><div class="output">PYTHON PROGRAMMING
+Python</div></article><article class="lesson" id="lesson2"><h2>2. Lists and list methods</h2><p>A list is an ordered, mutable collection that can contain repeated values and mixed types. Index and slice it like a sequence. Common methods: append, extend, insert, remove, pop, sort, reverse, index and count. Assignment to a list element changes the list.</p><h3>Example program</h3><pre class="code">marks = [70, 85, 60]
+marks.append(90)
+marks.sort()
+print(marks)</pre><h3>Expected result / explanation</h3><div class="output">[60, 70, 85, 90]</div></article><article class="lesson" id="lesson3"><h2>3. Tuples</h2><p>A tuple is an ordered, immutable sequence. It is useful for fixed records and values that should not be changed accidentally. A one-item tuple needs a trailing comma, for example (5,). Tuples support indexing, slicing, iteration, count() and index().</p><h3>Example program</h3><pre class="code">point = (4, 7)
+x, y = point
+print(&quot;x =&quot;, x, &quot;y =&quot;, y)</pre><h3>Expected result / explanation</h3><div class="output">x = 4 y = 7</div></article><article class="lesson" id="lesson4"><h2>4. Sets</h2><p>A set stores unique hashable elements and is useful for removing duplicates and membership tests. Sets are unordered and do not support positional indexing. Operations include union (|), intersection (&amp;), difference (-) and symmetric difference (^).</p><h3>Example program</h3><pre class="code">a = {1, 2, 3, 3}
+b = {3, 4, 5}
+print(a)
+print(a | b)
+print(a &amp; b)</pre><h3>Expected result / explanation</h3><div class="output">{1, 2, 3}
+{1, 2, 3, 4, 5}
+{3}</div></article><article class="lesson" id="lesson5"><h2>5. Dictionaries and operations</h2><p>A dictionary maps unique keys to values. Keys must be hashable. Create with braces or dict(), access with d[key] or d.get(key), add/update with assignment, remove with pop() or del, and iterate using items(), keys() or values(). Dictionaries preserve insertion order in modern Python.</p><h3>Example program</h3><pre class="code">student = {&quot;name&quot;: &quot;Riya&quot;, &quot;marks&quot;: 88}
+student[&quot;grade&quot;] = &quot;A&quot;
+print(student.get(&quot;name&quot;))
+for key, value in student.items():
+    print(key, value)</pre><h3>Expected result / explanation</h3><div class="output">Riya
+name Riya
+marks 88
+grade A</div></article><article class="lesson" id="lesson6"><h2>6. List comprehension</h2><p>A list comprehension builds a list from an iterable using a compact expression, optionally followed by a condition. The general pattern is [expression for item in iterable if condition]. Use ordinary loops when the transformation is complex or less readable.</p><h3>Example program</h3><pre class="code">squares = [n*n for n in range(1, 6)]
+evens = [n for n in range(10) if n % 2 == 0]
+print(squares)
+print(evens)</pre><h3>Expected result / explanation</h3><div class="output">[1, 4, 9, 16, 25]
+[0, 2, 4, 6, 8]</div></article><article class="lesson" id="lesson7"><h2>7. Regular expressions (Regex)</h2><p>The re module provides pattern-based text matching. Common metacharacters: . any character (except newline by default), ^ start, $ end, * zero or more, + one or more, ? optional, {m,n} repetition range, [] character class, () group, \d digit, \w word character and \s whitespace. Use raw strings such as r&quot;\d+&quot;. Functions include match(), search(), findall(), sub() and fullmatch().</p><h3>Example program</h3><pre class="code">import re
+text = &quot;Order 125 and 240&quot;
+print(re.findall(r&quot;\d+&quot;, text))
+print(bool(re.fullmatch(r&quot;[A-Z]{2}\d{3}&quot;, &quot;AB123&quot;)))</pre><h3>Expected result / explanation</h3><div class="output">[&#x27;125&#x27;, &#x27;240&#x27;]
+True</div></article><section class="panel"><h2>Check your understanding</h2><ol><li>Define the key concept in this lesson in your own words.</li><li>Run the example and change at least two input values.</li><li>Write one similar program without copying the example.</li></ol></section><div class="footer">Prepared for CSE1005 Python Programming · Ms Sayali Dolas · D.Y. Patil International University, Akurdi<br><small>Learning notes are supplementary explanations aligned to the supplied syllabus. Follow the university syllabus and lab manual for prescribed requirements.</small></div></main></body></html>

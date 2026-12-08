@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Module 4: Object-Oriented Programming and File Handling | Python Programming</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><small>D.Y. PATIL INTERNATIONAL UNIVERSITY, AKURDI · AY 2026–27</small><h1>Module 4: Object-Oriented Programming and File Handling</h1><div>Theory module · Contact hours: 7 · CSE1005</div></header><main class="wrap"><nav class="nav"><a href="../index.html">Home</a><a href="../theory.html">Theory</a><a href="../practicals.html">Practicals</a><a href="../programs.html">Programs</a><a href="../viva.html">Viva & Questions</a><a href="../downloads.html">Downloads</a></nav><section class="hero"><span class="tag">MODULE 4</span><h2>What you will learn</h2><p>This module follows the topics listed in the supplied CSE1005 theory syllabus. Work through each lesson, run the examples in Python 3, and attempt the practice tasks.</p><ol><li><a href="#lesson1">Classes and objects</a></li><li><a href="#lesson2">Constructors and destructors</a></li><li><a href="#lesson3">Inheritance</a></li><li><a href="#lesson4">Polymorphism and method overriding</a></li><li><a href="#lesson5">Encapsulation</a></li><li><a href="#lesson6">Text and CSV file handling</a></li><li><a href="#lesson7">Exception handling</a></li></ol></section><article class="lesson" id="lesson1"><h2>1. Classes and objects</h2><p>A class defines a new type and bundles data (attributes) with behaviour (methods). An object is an instance of a class. The first instance-method parameter is conventionally named self and refers to the current object.</p><h3>Example program</h3><pre class="code">class Student:
+    def display(self):
+        print(&quot;Student record&quot;)
+
+s = Student()
+s.display()</pre><h3>Expected result / explanation</h3><div class="output">Student record</div></article><article class="lesson" id="lesson2"><h2>2. Constructors and destructors</h2><p>__init__() initializes a newly created instance; it is commonly called a constructor in introductory teaching. It can assign instance attributes. __del__() is a finalizer that may be called when an object is about to be destroyed, but its timing is not guaranteed; do not rely on it for essential file or resource cleanup.</p><h3>Example program</h3><pre class="code">class Student:
+    def __init__(self, name):
+        self.name = name
+
+s = Student(&quot;Asha&quot;)
+print(s.name)</pre><h3>Expected result / explanation</h3><div class="output">Asha</div></article><article class="lesson" id="lesson3"><h2>3. Inheritance</h2><p>Inheritance creates a class based on another class. The derived class can reuse and extend parent behaviour. super() provides access to methods in the method resolution order. Python supports single, multiple, multilevel and hierarchical inheritance patterns.</p><h3>Example program</h3><pre class="code">class Person:
+    def __init__(self, name):
+        self.name = name
+class Student(Person):
+    def show(self):
+        print(self.name)
+Student(&quot;Neha&quot;).show()</pre><h3>Expected result / explanation</h3><div class="output">Neha</div></article><article class="lesson" id="lesson4"><h2>4. Polymorphism and method overriding</h2><p>Polymorphism means the same interface or operation can work with objects of different types. A subclass overrides a parent method by defining a method with the same name. Duck typing focuses on supported behaviour rather than an object’s declared class.</p><h3>Example program</h3><pre class="code">class Bird:
+    def sound(self): return &quot;sound&quot;
+class Sparrow(Bird):
+    def sound(self): return &quot;chirp&quot;
+print(Sparrow().sound())</pre><h3>Expected result / explanation</h3><div class="output">chirp</div></article><article class="lesson" id="lesson5"><h2>5. Encapsulation</h2><p>Encapsulation groups data and methods and defines how internal state is accessed. A single leading underscore indicates a non-public convention. Double-leading underscores trigger name mangling; they do not create absolute privacy. Properties can validate values while presenting attribute-like access.</p><h3>Example program</h3><pre class="code">class Account:
+    def __init__(self, balance):
+        self._balance = balance
+    def deposit(self, amount):
+        if amount &gt; 0:
+            self._balance += amount
+    def get_balance(self):
+        return self._balance
+a = Account(100)
+a.deposit(50)
+print(a.get_balance())</pre><h3>Expected result / explanation</h3><div class="output">150</div></article><article class="lesson" id="lesson6"><h2>6. Text and CSV file handling</h2><p>Use open(path, mode, encoding=&quot;utf-8&quot;) to work with files. Common modes: r read, w overwrite/create, a append, x create exclusively, b binary and + read/write. Prefer with open(...) as file so the file closes automatically. CSV files can be processed with Python’s csv module or Pandas.</p><h3>Example program</h3><pre class="code">with open(&quot;notes.txt&quot;, &quot;w&quot;, encoding=&quot;utf-8&quot;) as file:
+    file.write(&quot;Python file handling\n&quot;)
+with open(&quot;notes.txt&quot;, &quot;r&quot;, encoding=&quot;utf-8&quot;) as file:
+    print(file.read(), end=&quot;&quot;)</pre><h3>Expected result / explanation</h3><div class="output">Python file handling</div></article><article class="lesson" id="lesson7"><h2>7. Exception handling</h2><p>An exception is a runtime error condition. Use try for risky statements, except for selected exceptions, else for code that runs if no exception occurs, and finally for cleanup that must run either way. Raise exceptions with raise. Catch specific exceptions rather than using a broad except without a reason.</p><h3>Example program</h3><pre class="code">try:
+    number = int(&quot;abc&quot;)
+except ValueError:
+    print(&quot;Please enter a valid integer&quot;)
+finally:
+    print(&quot;Finished&quot;)</pre><h3>Expected result / explanation</h3><div class="output">Please enter a valid integer
+Finished</div></article><section class="panel"><h2>Check your understanding</h2><ol><li>Define the key concept in this lesson in your own words.</li><li>Run the example and change at least two input values.</li><li>Write one similar program without copying the example.</li></ol></section><div class="footer">Prepared for CSE1005 Python Programming · Ms Sayali Dolas · D.Y. Patil International University, Akurdi<br><small>Learning notes are supplementary explanations aligned to the supplied syllabus. Follow the university syllabus and lab manual for prescribed requirements.</small></div></main></body></html>
